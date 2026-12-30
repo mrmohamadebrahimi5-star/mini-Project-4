@@ -1,0 +1,7 @@
+pair,question,NB,RNN,LSTM,GRU
+"1) reorder, same meaning",What year did the Titanic sink ?,NUM 0.88,NUM 0.98,NUM 1.00,NUM 1.00
+"1) reorder, same meaning",The Titanic did sink in what year ?,NUM 0.92,NUM 0.88,NUM 0.99,NUM 1.00
+"2) same words, other class",What city was the president born in ?,LOC 0.86,LOC 0.97,LOC 1.00,LOC 1.00
+"2) same words, other class",What president was born in the city ?,LOC 0.86,HUM 0.97,HUM 0.99,HUM 0.99
+3) changed cue phrase,How many people live in Tokyo ?,NUM 1.00,NUM 0.98,NUM 1.00,NUM 1.00
+3) changed cue phrase,Which people live in Tokyo ?,NUM 0.73,HUM 0.59,NUM 0.54,NUM 0.54

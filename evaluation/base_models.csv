@@ -1,0 +1,5 @@
+model,balanced accuracy,macro F1
+NB,0.6589,0.666
+RNN,0.694,0.7153
+LSTM,0.7569,0.7823
+GRU,0.7486,0.7652
